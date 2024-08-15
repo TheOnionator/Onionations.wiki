@@ -446,4 +446,4 @@
         - List of Nations it is at War with
         - List of Automation Parameters
 - Automation Parameters
-    -
+    - [insert stuff here]
