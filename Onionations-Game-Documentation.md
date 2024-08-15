@@ -1,0 +1,449 @@
+- Map
+    - 10,000 by 10,000 Square Tiles
+    - 1 Tile = 1 Square Kilometer
+    - Map Area = 100 Million Square Kilometers
+- Tiers
+    - T1 - Stone Age
+    - T2 - Bronze Age
+    - T3 - Medieval Age
+    - T4 - Industrial Revolution/WW1
+- Tile Types
+    - Residential
+        - Consumes Food Units to produce Population
+    - Farm
+        - Produces Food Units
+    - Resource
+        - Produce Various Raw Resources
+    - Factory
+        - Consume Raw Resources to Make More Complex Resources
+    - Military Factory
+        - Military Factory produces Military Equipment (Weapons, Vehicles etc.)
+    - Science
+        - Consumes various Products to produce Science Units
+- Resources
+    - Food Units (Amount of Food consumed per 1 Population Per Day) (365/1 Population/Year)
+    - Population (Self Explanatory) (Basic Resource used to Populate every type of Tile)
+    - Electricity (Different facilities will have different production and consumption) (Expressed in kW, MW, GW, TW, PW, EW, ZW, YW) (kilo, Mega, Giga, Tera, Peta, Exa, Zetta, Yotta) (Watts)
+    - Science Units (The Cost of Research)
+    - Stone (Raw Resource)
+    - Wood (Raw Resource)
+    - Coal (Raw Resource)
+    - Metals (Raw Resource)
+    - Rare Earth Metals (Raw Resource)
+    - Oil (Raw Resource)
+    - Uranium (Raw Resource)
+    - Bronze
+    - Iron
+    - Steel
+    - Concrete
+    - Gunpowder
+    - Chemicals
+    - Electronics
+    - Composites
+- Military Resources
+    - Units
+        - Rock Thrower - 2 Military Power
+        - Spearman - 4 Military Power
+        - Basic Bronze Swordman - 10 Military Power
+        - Bronze Cavalry - 50 Military Power
+        - Archer - 25 Military Power
+        - Basic Iron Swordman - 50 Military Power
+        - Iron Cavalry - 200 Military Power
+        - Flame Archers - 80 Military Power
+        - Basic Pistoleer - 200 Military Power
+        - Basic Musketeer - 300 Military Power
+        - Cartridge Rifleman - 500 military Power
+        - Autorifleman - 1000 Military Power
+        - Machine Gunner - 4000 Military Power
+        - Rocket Specialist - 6000 Military Power
+    - Infantry Equipment
+        - Rock
+        - Spear
+        - Bronze Armor
+        - Bronze Sword
+        - Bow
+        - Bronze Arrow
+        - Iron Armor
+        - Iron Sword
+        - Torch Arrow
+        - Basic Gunpowder Pistol
+        - Basic Gunpowder Musket
+        - Cartridge Rifle
+        - Automatic Rifle
+        - Machine Gun
+        - Rocket Launcher
+    - Vehicles
+        - Basic Armored Personnel Carrier - 20,000 Military Power
+        - Basic Tank - 50,000 Military Power
+        - Machine Gun Biplane - 100,000 Military Power
+        - Bomber Biplane - 200,000 Military Power
+        - Napalm Bomber Biplane - 400,000 Military Power
+        - Mustard Gas Bomber Biplane - 800,000 Military Power
+    - Weapons
+        - Hwacha - 2500 Military Power
+        - 100kg Gunpowder Charge - 5000 Military Power
+        - 1 Tonne Gunpowder Charge - 50,000 Military Power
+        - 10 Tonne Gunpower Charge  - 500,000 Military Power
+        - Basic Artillery Gun - 100,000 Military Power
+        - Basic Unguided Rocket Launcher - 8,000,000 Military Power
+        - Basic Bomb - 5000 Military Power
+        - Basic Napalm Bomb - 10,000 Military Power
+        - Basic Mustard Gas Bomb - 15,000 Military Power
+        - Mustard Gas Launcher - 20,000,000 Military Power
+- Production, Expansion and Consumption Mechanics
+    - All countries start with 4 tiles (250 Citizens):
+        - A T1 Residential Tile with 100 Citizens that produces 50 Population Annualy
+        - A T1 Farm Tile that produces 1000 Food Units per Day, houses 50 workers
+        - A T1 Resource Tile that produces 50 Wood per Day, houses 50 workers
+        - A T1 Resource Tile that produces 50 stone per Day, houses 50 workers
+    - Tile Tiers
+        - Residential Tiles
+            - All Residential Tiles Produce 50% of their Population every Year
+            - T1 - 1,000 Citizen Capacity, 200 HP - 10,000 Wood, 10,000 Stone Cost
+            - T2 - 5,000 Citizen Capacity, 500 HP - 100,000 Stone, 25,000 Wood, 5,000 Bronze Cost
+            - T3 - 25,000 Citizen Capacity, 1000 HP - 1,000,000, Stone, 50,000, Wood 25,000 Iron Cost
+            - T4 - 100,000 Citizen Capacity, 2000 HP - 5,000,000 Concrete, 100,000 Steel Cost, Electrity Consumption - 500 MW
+        - Farm Tiles
+            - T1 - 1000 Food Units per Day, 50 workers - 8,000 Wood, 2,000 Stone Cos
+            - T2 - 10,000 Food Units per Day, 400 workers - 50,000 Stone, 20,000 Wood, 4,000 Bronze Cost
+            - T3 - 50,000 Food Units per Day, 2000 workers - 200,000 Stone, 25,000 Iron Cost
+            - T4 - 250,000 Food Units Per Day, 10,000 workers - 2,000,000 Concrete, 50,000 Steel Cost, Electricity Consumption - 200 MW
+        - Resource Tiles
+            - T1 - 2000 HP
+                - Wood - 50 per Day, 50 workers - 8,000 Wood, 4,000 Stone Cost
+                - Stone - 50 per Day, 50 workers - 16,000 Wood, 5,000 Stone Cost
+                - Coal - 25 per Day, 100 workers - 20,000 Wood, 10,000 Stone Cost
+                - Metals - 10 per Day, 100 workers - 20,000 Stone, 10,000 Wood Cost
+            - T2 - 5000 HP
+                - Wood - 500 per Day, 200 workers - 25,000 Stone, 40,000 Wood, 5,000 Bronze Cost
+                - Stone - 500 per Day, 200 workers - 80,000 Wood, 20,000 Stone, 10,000 Bronze Cost
+                - Coal - 250 per Day, 400 workers - 100,000 Wood, 50,000 Stone, 15,000 Bronze Cost
+                - Metals - 100 per Day, 500 workers - 100,000 Stone, 50,000 Wood, 20,000 Bronze Cost
+            - T3 - 10000 HP
+                - Wood - 2500 per Day, 800 workers - 50,000 Stone, 50,000 Wood, 25,000 Iron Cost
+                - Stone - 2500 per Day, 800 workers - 80,000 Stone, 40,000 Wood, 40,000 Iron Cost
+                - Coal - 2000 per Day, 2000 workers - 20,000 Stone, 50,000 Wood, 50,000 Iron Cost
+                - Metals - 500 per Day, 3000 workers - 40,000 Stone, 80,000 Iron Cost
+            - T4 - 20000 HP
+                - Wood - 25000 per Day, 4000 workers - 2,500,000 Concrete, 80,000 Steel, Electricity Consumption - 250 MW
+                - Stone - 25000 per Day, 4000 workers - 2,500,000 Concrete, 80,000 Steel, Electricity Consumption - 250 MW
+                - Coal - 20000 per Day, 6000 workers - 4,000,000 Concrete, 150,000 Steel, Electricity Consumption - 500 MW
+                - Metals - 10000 per Day, 10000 workers - 5,000,000 Concrete, 250,000 Steel, Electricity Consumption - 800 MW
+                - Rare Earth Metals - 1000 per Day, 10000 workers - 5,000,000 Concrete, 250,000 Steel, Electricity Consumption - 1000 MW
+                - Oil - 8000 per Day, 15000 workers - 8,000,000 Concrete, 400,000 Steel, Electricity Consumption - 1000 MW
+        - Factory Tiles
+            - T1 - 2000 HP
+                - (None at the Moment)
+            - T2 - 5000 HP
+                - Bronze, 10 Metals per Day, 25 Coal per Day - 8 Bronze per Day
+                    - 50,000 Stone, 25,000 Wood, 5,000 Metals Cost
+            - T3 - 10000 HP
+                - Iron, 100 Metals per Day, 200 Coal per Day - 20 Iron per Day
+                    - 250,000 Stone, 50,000 Wood, 20,000 Bronze Cost
+            - T4 - 20000 HP
+                - Coal Power Plant, 10000 Coal per Day - 10,000 MW
+                    - 500,000 Iron, 500,000 Stone Cost
+                - Large Coal Power Plant, 1,000,000 Coal per Day - 2,000,000 MW (2 TW)
+                    - 250,000,000 Concrete, 50,000,000 Steel Cost
+                - Concrete, 25000 Stone per Day, 1000 Metals per Day - 25000 Concrete per Day, Electricity Consumption - 400 MW
+                    - 1,000,000 Stone, 100,000 Iron Cost
+                - Steel, 20000 Metals per Day, 5000 Coal per Day - 5000 Steel per Day, Electricity Consumption - 1000 MW
+                    - 5,000,000 Concrete, 500,000 Iron Cost
+                - Chemicals, 8000 Oil per Day - 4000 Chemicals per Day, Electricity Consumption - 800 MW
+                    - 10,000,000 Concrete, 1,000,000 Steel Cost
+                - Gunpowder, 5000 Coal per Day, 2000 Chemicals per Day - 4000 Gunpowder per Day, Electricity Consumption - 800 MW
+                    - 10,000,000 Concrete, 1,000,000 Steel Cost
+        - Military Factory Tiles
+            - T1 - 2000 HP
+                - Rock, 100 Stone per Day - 10 Rocks per Day
+                    - 10,000 Stone, 16,000 Wood Cost
+                - Spear, 10 Rocks per Day, 100 Wood per Day - 10 Spears per Day
+                    - 10,000 Stone, 16,000 Wood Cost
+                - Rock Thrower, 10 Rocks per Day, 2 Population per Day - 2 Rock Throwers per Day
+                    - 30,000 Wood, 20,000 Stone Cost
+                - Spear Thrower, 10 Spears per Day, 2 Population per Day - 2 Spear Throwers per Day
+                    - 30,000 Wood, 20,000 Stone Cost
+            - T2 - 5000 HP
+                - Bronze Armor, 4 Bronze per Day - 1 Bronze Armor per Day
+                    - 40,000 Stone, 10,000 Wood, 4,000 Bronze Cost
+                - Bronze Sword, 4 Bronze per day - 2 Bronze Swords per Day
+                    - 20,000 Stone, 5,000 Wood, 2,000 Bronze Cost
+                - Bow, 200 Wood per Day, 20 Bronze per Day - 10 Bows per Day
+                    - 25,000 Stone, 20,000 Wood, 2,500 Bronze Cost
+                - Bronze Arrow, 100 Wood per Day, 50 Bronze per Day - 50 Bronze Arrows per Day
+                    - 20,000 Stone, 5,000 Wood, 2,000 Bronze Cost
+                - Basic Bronze Swordman, 1 Bronze Armor per Day, 2 Bronze Sword per Day, 1 Population per Day - 1 Basic Bronze Swordman per day
+                    - 50,000 Stone, 10,000 Wood, 5,000 Bronze Cost
+                - Bronze Cavalry, 4 Bronze Armor per Day, 4 Bronze Sword per Day,  4 Population per Day - 1 Bronze Cavalry per Day
+                    - 100,000 Stone, 20,000 Wood, 10,000 Bronze Cost
+                - Bronze Archer, 2 Bows per Day, 10 Bronze Arrows per Day, 2 Population per Day - 2 Bronze Archers per Day
+                    - 80,000 Stone, 10,000 Wood, 10,000 Bronze Cost
+            - T3 - 10000 HP
+                - Iron Armor, 10 Iron per Day - 1 Iron Armor per Day
+                - Iron Sword, 10 Iron per Day - 2 Iron Swords per Day
+                - Torch Arrow - 500 Wood per Day, 200 Coal per Day - 100 Torch Arrows per Day
+                - Iron Swordman - 1 Iron Armor per Day, 2 Iron Swords per day, 1 Population per Day - 1 Iron Swordman per Day
+                - Iron Cavalry - 4 Iron Armor per Day, 4 Iron Swords per Day, 4 Population per Day - 1 Iron Cavalry per Day
+                - Flame Archer, 2 Bows per Day, 10 Torch Arrows per Day, 2 Population per Day - 2 Flame Archers per Day
+                - Hwacha - 100 Torch Arrows per Day, 80 Iron per day - 1 Hwacha per Day
+            - T4 - 20000 HP
+                - Basic Gunpowder Pistol, 500 Gunpowder per Day, 200 Steel per Day - 2 Basic Gunpowder Pistols per Day, Electricity Consumption - 500 MW
+                    - 2,000,000 Concrete, 100,000 Steel Cost
+                - Basic Gunpowder Musket, 1000 Gunpowder per Day, 400 Steel per Day - 2 Basic Muskets per Day, Electricity Consumption - 500 MW
+                    - 2,000,000 Concrete, 100,000 Steel Cost
+                - Cartridge Rifle, 1000 Gunpowder per Day, 500 Steel per Day - 1 Cartridge Rifle per Day, Electricity Consumption - 1000 MW
+                    - 2,000,000 Concrete, 100,000 Steel Cost
+                - Automatic Rifle, 2000 Gunpowder per Day, 1000 Steel per Day - 2 Automatic Rifles per Day, Electricity Consumption - 2000 MW
+                    - 4,000,000 Concrete, 250,000 Steel Cost
+                - Machine Gun, 4000 Gunpowder per Day, 2000 Steel per Day - 1 Machine Gun per Day, Electricity Consumption -  4000 MW
+                    - 5,000,000 Concrete, 250,000 Steel Cost
+                - Rocket Launcher, 8000 Gunpowder per Day, 4000 Steel per Day - 1 Rocket Launcher per Day, Electricity Consumption - 8000 MW
+                    - 10,000,000 Concrete, 500,000 Steel Cost
+                - Basic Pistoleer, 2 Basic Gunpowder Pistols per Day, 2 Population per Day - 2 Basic Pistoleers per Day, Electricity Consumption - 1000 MW
+                    - 4,000,000 Concrete, 250,000 Steel Cost
+                - Basic Musketeer, 2 Muskets per Day, 1 Population per Day - 1 Muskeeter per Day
+                    - 4,000,000 Concrete, 250,000 Steel Cost, Electricity Consumption - 1000 MW
+                - Cartridge Rifleman, 1 Cartridge Rifle per Day, 1 Population per Day - 1 Cartridge Rifleman per Day, Electricity Consumption - 2000 MW
+                    - 4,000,000 Concrete, 250,000 Steel Cost
+                - Autorifleman, 2 Automatic Rifles per Day, 2 Population per Day - 2 Automatic Riflemen per Day, Electricity Consumption - 4000 MW
+                    - 10,000,000 Concrete, 500,000 Steel Cost
+                - Machine Gunner, 1 Machine Gun per Day, 1 Population per Day - 1 Machine Gunner per Day, Electricity Consumption - 8000 MW
+                    - 10,000,000 Concrete, 500,000 Steel Cost
+                - Rocket Specialist, 1 Rocket Launcher per Day, 1 Population per Day - 1 Rocket Specialist per Day, Electricity Consumption - 16,000 MW
+                    - 10,000,000 Concrete, 500,000 Steel Cost
+                - Basic Armored Personel Carrier, 4000 Oil per Day, 10000 Steel per Day - 1 Basic Armored Personel Carrier per Day, Electricity Consumption - 50,000 MW
+                    - 15,000,000 Concrete, 800,000 Steel Cost
+                - Basic Tank, 10000 Oil per Day, 40000 Steel per Day - 1 Basic Tank per Day, Electricity Consumption - 100,000 MW
+                    - 20,000,000 Concrete, 1,000,000 Steel Cost
+                - Machine Gun Biplane 16000 Oil Per Day, 20000 Steel per Day - 1 Machine Gun Biplane per Day, Electricity Consumption - 250,000 MW
+                    - 30,000,000 Concrete, 1,000,000 Steel Cost
+                - Bomber Biplane, 10 Basic Bombs per Day,  16000 Oil Per Day, 20000 Steel per Day - 1 Bomber Biplane per Day, Electricity Consumption - 250,000 MW
+                    - 30,000,000 Concrete, 1,000,000 Steel Cost
+                - Napalm Bomber Biplane, 10 Napalm Bombs per Day,  16000 Oil Per Day, 20000 Steel per Day - 1 Napalm Bomber Biplane per Day, Electricity Consumption - 250,000 MW
+                    - 30,000,000 Concrete, 1,000,000 Steel Cost
+                - Mustard Gas Bomber Biplane, 10 Mustard Gas Bombs per Day, 16000 Oil Per Day, 20000 Steel per Day - 1 Mustard Gas Bomber Biplane per Day, Electricity Consumption - 250,000 MW
+                    - 30,000,000 Concrete, 1,000,000 Steel Cost
+                - 100kg Gunpowder Charge, 5000 Gunpowder per Day, 1000 Steel per Day - 1, 100kg Gunpowder Charge per Day, Electricity Consumption - 10,000 MW
+                    - 5,000,000 Concrete, 100,000 Steel Cost
+                - 1 Tonne Gunpowder Charge, 50,000 Gunpowder per Day 10,000 Steel per Day - 1, 1 Tonne Gunpowder Charge per Day, Electricity Consumption - 100,000 MW
+                    - 50,000,000 Concrete, 1,000,000 Steel Cost
+                - 10 Tonne Gunpower Charge, 500,000 Gunpowder per Day, 100,000 Steel per Day - 1, 10 Tonne Gunpowder Charge per Day, Electricity Consumption - 1,000,000 MW
+                    - 500,000,000 Concrete, 10,000,000 Steel Cost
+                - Basic Artillery Gun, 250,000 Gunpowder per Day, 100,000 Steel per Day - 1 Basic Artillery Gun per Day, Electricity Consumption - 250,000 MW per Day
+                    - 40,000,000 Concrete, 2,000,000 Steel Cost
+                - Basic Unguided Rocket Launcher, 1,000,000 Gunpowder per Day, 500,000 Steel per Day - 1 Basic Unguided Rocket Launcher per Day, Electricity Consumption - 2,000,000 MW
+                    - 100,000,000 Concrete, 5,000,000 Steel Cost
+                - Basic Bomb - 1000 Gunpowder per Day, 1000 Steel per Day - 10 Basic Bombs per Day, Electricity Consumption - 50,000 MW
+                    - 50,000,000 Concrete, 1,000,000 Steel Cost
+                - Basic Napalm Bomb - 4000 Oil per Day, 1000 Gunpowder per Day, 1000 Steel per Day - 10 Basic Napalm Bombs per Day, Electricity Consumption - 50,000 MW
+                    - 50,000,000 Concrete, 1,000,000 Steel Cost
+                - Basic Mustard Gas Bomb, 8000 Chemicals per Day, 1000 Gunpowder per Day, 1000 Steel per Day - 1 Basic Mustard Gas Bomb per Day, Electricity Consumption - 50,000 MW
+                    - 50,000,000 Concrete, 1,000,000 Steel Cost
+                - Mustard Gas Launcher, 1,000,000 Chemicals per Day, 100,000 Gunpowder per Day, 50,000 Steel per Day - 1 Mustard Gas Launcher per Day, Electricity Consumption - 1,000,000 MW
+                    - 50,000,000 Concrete, 1,000,000 Steel Cost
+- Science Labs
+    - T1 Science Lab - 1,000 HP
+        - T1 Science, 20 Wood per Day, 20 Stone per Day - 100 T1 Science per day
+        - 1000 Workers
+        - 2000 Wood, 2000 Stone Cost
+    - T2 Science Lab - 10,000 HP
+        - 500 Metals, 500 Coal, 100 Bronze per Day - 100 T2 Science per Day
+        - 1000 Workers
+        - 50000 Metals, 50000 Coal, 10000 Bronze Cost
+    - T3 Science Lab - 100,000 HP
+        - 10,000 Coal per Day, 5000 Bronze per Day, 1000 Iron per Day - 100 T3 Science per Day
+        - 1000 Workers
+        - 1,000,000 Coal, 500,000 Bronze, 100,000 Iron Cost
+    - T4 Science Lab - 1000,000 HP
+        - 100,000 Concrete per Day, 10,000 Steel per Day - 100 T4 Science per Day, Electricity Consumption - 1000 MW
+        - 1000 Workers
+        - 10,000,000 Concrete, 1,000,000 Steel Costz
+- Tech Tree
+    - T1
+        - T1 Science Lab - Free
+        - Production
+            - T1 Basic Resources
+                - T1 Residential Tile - 100 T1 Science
+                - T1 Farm Tile - 100 T1 Science
+                - T1 Resource Wood Tile - 100 T1 Science
+                - T1 Resource Stone Tile - 100 T1 Science
+            - T1 Advanced Resources
+                - T1 Resource Coal Tile  - 1,000,000 T1 Science
+                - T1 Resource Metals Tile - 2,000,000 T1 Science
+        - Military
+            - T1 Infantry Equipment
+                - T1 Rock Military Factory - 5,000,000 T1 Science
+                - T1 Spear Military Factory - 8,000,000 T1 Science
+            - T1 Units
+                - T1 Rock Thrower Military Factory - 10,000,000 T1 Science
+                - T1 Spearman Military Factory - 16,000,000 T1 Science
+        - T2 Science Lab - 25,000,000 T1 Science
+    - T2
+        - Production
+            - T2 Residential Tile - 1,000,000 T2 Science
+            - T2 Farm Tile - 1,000,000 T2 Science
+            - T2 Resource Wood Tile - 1,000,000 T2 Science
+            - T2 Resource Stone Tile - 1,000,000 T2 Science
+            - T2 Resource Coal Tile - 2,000,000 T2 Science
+            - T2 Resource Metals Tile - 5,000,000 T2 Science
+            - T2 Bronze Factory - 10,000,000 T1 Science
+        - Military
+            - T2 Infantry Equipment
+                - T2 Bronze Armor Factory - 20,000,000 T2 Science
+                - T2 Bronze Sword Factory - 30,000,000 T2 Science
+                - T2 Bow Factory - 40,000,000 T2 Science
+                - T2 Bronze Arrow Factory -  40,000,000 T2 Science
+            - T2 Units
+                - T2 Bronze Swordman Factory - 50,000,000 T2 Science
+                - T2 Bronze Cavalry Factory - 50,000,000 T2 Science
+                - T2 Bronze Archer Factory - 80,000,000 T2 Science
+        - T3 Science Lab - 100,000,000 T2 Science
+    - T3
+        - Production
+            - T3 Residential Tile - 5,000,000 T3 Science
+            - T3 Farm Tile - 5,000,000 T3 Science
+            - T3 Resource Wood Tile - 5,000,000 T3 Science
+            - T3 Resource Stone Tile - 5,000,000 T3 Science
+            - T3 Resource Coal Tile - 10,000,000 T3 Science
+            - T3 Resource Metals Tile - 50,000,000 T3 Science
+            - T3 Iron Factory - 100,000,000 T2 Science
+        - Military
+            - T3 Infantry Equipment
+                - T3 Iron Armor Factory - 200,000,000 T3 Science
+                - T3 Iron Sword Factory - 300,000,000 T3 Science
+                - T3 Torch Arrow Factory - 500,000,000 T3 Science
+            - T3 Units
+                - T3 Iron Swordman Factory - 400,000,000 T3 Science
+                - T3 Iron Cavalry Factory - 600,000,000 T3 Science
+                - T3 Flame Archer Factory - 800,000,000 T3 Science
+            - T3 Weapons
+                - T3 Hwacha - 1,000,000,000 T3 Science
+        - T4 Science Lab - 2,000,000,000 T3 Science
+    - T4
+        - Production
+            - T4 Residential Tile - 10,000,000 T4 Science
+            - T4 Farm Tile - 10,000,000 T4 Science
+            - T4 Resource Wood Tile - 10,000,000 T4 Science
+            - T4 Resource Stone Tile - 10,000,000 T4 Science
+            - T4 Resource Coal Tile - 25,000,000 T4 Science
+            - T4 Resource Metals Tile - 100,000,000 T4 Science
+            - T4 Resource Rare Earth Metals Tile - 200,000,000 T4 Science
+            - T4 Resource Oil Tile - 500,000,000 T4 Science
+            - T4 Coal Power Plant - 1,000,000,000 T3 Science
+            - T4 Large Coal Power Plant - 50,000,000,000 T4 Science
+            - T4 Concrete Factory - 1,000,000,000 T3 Science
+            - T4 Steel Factory - 1,000,000,000 T3 Science
+            - T4 Gunpowder Factory - 1,000,000,000 T4 Science
+            - T4 Chemicals Factory - 2,000,000,000 T4 Science
+        - Military
+            - T4 Infantry Equipment
+                - T4 Basic Gunpowder Pistol Factory - 1,000,000,000 T4 Science
+                - T4 Basic Gunpowder Musket Factory - 2,000,000,000 T4 Science
+                - T4 Cartridge Rifle Factory - 5,000,000,000 T4 Science
+                - T4 Automatic Rifle Factory - 10,000,000,000 T4 Science
+                - T4 Machine Gun Factory - 20,000,000,000 T4 Science
+                - T4 Rocket Launcher Factory - 50,000,000,000 T4 Science
+            - T4 Units
+                - T4 Basic Pistoleer Factory - 2,000,000,000 T4 Science
+                - T4 Basic Musketeer Factory - 4,000,000,000 T4 Science
+                - T4 Cartridge Rifleman Factory - 10,000,000,000 T4 Science
+                - T4 Autorifleman Factory - 20,000,000,000 T4 Science
+                - T4 Machine Gunner Factory - 40,000,000,000 T4 Science
+                - T4 Rocket Specialist Factory - 100,000,000,000 (100B) T4 Science
+            - T4 Vehicles
+                - T4 Basic Armored Personel Carrier Factory - 100,000,000,000 (100B) T4 Science
+                - T4 Basic Tank Factory - 200,000,000,000 (200B) T4 Science
+                - T4 Machine Gun Biplane Factory - 400,000,000,000 (400B) T4 Science
+                - T4 Bomber Biplane Factory - 600,000,000,000 (600B) T4 Science
+                - T4 Napalm Bomber Biplane Factory - 800,000,000,000 (800B) T4 Science
+                - T4 Mustard Gas Bomber Biplane Factory - 1,000,000,000,000 (1T) T4 Science
+            - T4 Weapons
+                - T4 100kg Gunpowder Charge Factory - 5,000,000,000 T4 Science
+                - T4 1 Tonne Gunpowder Charge Factory - 25,000,000,000 T4 Science
+                - T4 10 Tonne Gunpowder Charge Factory - 100,000,000,000 (100B) T4 Science
+                - T4 Basic Artillery Gun Factory - 500,000,000,000 (500B) T4 Science
+                - T4 Basic Unguided Rocket Launcher Factory - 1,000,000,000,000 (1T) T4 Science
+                - T4 Basic Bomb Factory - 300,000,000,000 (300B) T4 Science
+                - T4 Basic Napalm Bomb Factory - 400,000,000,000 (400B) T4 Science
+                - T4 Basic Mustard Gas Bomb Factory - 500,000,000,000 (500B) T4 Science
+                - T4 Mustard Gas Launcher Factory - 5,000,000,000,000 (5T) T4 Science
+- Gameplay Mechanics
+    - Time
+        - The Game starts at 10,000 BC - There is no upper Year Limit
+        - The Player has the ability to manually skip up to 100 Years at a time
+        - The Player can also specify an Automatic Time Interval that skips X years every Y seconds
+        - The Maximum Automatic Time Interval Speed is 10 Years/s, for example:
+            - Time Skip Setting - 50 Years, Interval Setting - 5 Seconds
+    - Expansion
+        - A Nation can expand only to empty tiles that are adjacent to tiles already owned by it
+        - Tiles are can be built only if there a Nation has enough Resources and Surplus Population
+        - Empty Tiles cannot be claimed by nations, they need to be built upon
+        - If a Nation does not posses enough Surplus Population but enough Resources , a Tile will be built but will not start producing at 100% capacity untill it is fully populated
+        - For example:
+            - A Tile at 0 Population will not produce anything at all
+            - A tile at 50% Population will only produce at 50% of its consumption and output
+            - A tile at full Population will produce at 100% capacity
+        - Nations cannot expand to tiles owned by other Nations without declaring War
+    - Resources
+        - Resource Tiles can be built on any Empty Tile but only 1 kind of Resource Tile can be built on a Tile
+        - The same also applies to every Production Tile
+        - Every Resource is arbitrarily stored with no limit or logistics required
+    - Research
+        - If Research is Queued, Science corresponding to the Tier of the Research will automatically be consumed upon being produced in a Science Lab
+    - Unit Movement and Deployment
+        - Units are arbitrarily stored in the same way as Resources untill they are deployed
+        - Units can be deployed to any Tile owned by your Nation
+        - Units can move to or merge with other Units only in Adjacent Tiles once per Day
+    - Combat Mechanics
+        - Each Unit can Take Over a maximum of 1 Adjacent Tile per Day
+        - Each Tile has an HP score that can be increased by technology and fortifications
+        - A battle can only be fought between 2 Tiles containing Units of Opposing Nations at War
+        - If 2 Units of Nations at War are fighting a battle and a 3rd Unit wants to join in, it needs to wait for the battle to conclude before fighting
+        - If the amount of Military Units attacking a given tile has a higher Military Power than the tile’s HP score, it takes the tile over
+        - If a given tile has a higher HP score than the Military Power of the Attacking Army, than the Attacking Army will not be able to take over that tile
+        - If a given tile has a higher HP score than the Military Power of the Attacking Army and has Friendly Units Defending it, the Attacking Army is Destroyed
+        - If a given tile has a lower HP score than the Military Power of the Attacking Army and and has Friendly Units Defending that are more powerful than the Attacking Army, the units will be fighting for:
+            - RoundUP(Attacking Army Military Power/Power Difference of Two Armies) * Days
+            - Example: Defending Army Military Power = 1000, Attacking Army Military Power = 900
+            - Power Difference of Two Armies = 100
+            - 900/100 = 9 Days
+            - After 9 Days the Attacking Army will be destroyed
+        - If a given tile has a lower HP score than the Military Power of the Attacking Army and and has Friendly Units Defending that are less powerful than the Attacking Army, then similarly to the previous example, the units will be fighting for:
+            - RoundUP(Defending Army Military Power/Power Difference of Two Armies) * Days
+            - Example: Defending Army Military Power = 2000, Attacking Army Military Power = 2500
+            - Power Difference of Two Armies = 500
+            - 2000/500 = 4 Days
+            - After 4 Days the Defending Army will be destroyed and the Defended Tile will be taken over by the Attacker
+        - When a Nation takes a tile over it has the option to:
+            - Hold it captive for the duration of the war, yielding 50% of all production and population resources, after which it could either be fully integrated into the nation or lost when the Defending Nation wins.
+            - Murder the tiles population and seize the means of production to be repopulated by the nations own citizens with no production debuffs.
+            - Destroy all of the tiles infrastructure and kill its population, leaving virtually nothing left
+        - Wars persist untill either:
+            - One of the nations declares a surrender, under which it gives away all of the tiles that it occupied and all of its tiles that were occupied by the enemy
+            - All of a nation’s tiles come under occupation or become destroyed and the losing nations dissolves and all of its tiles are completely integrated into the winning nation
+        - A War is automatically declared when one Nation attacks another
+    - 
+- Code Structure
+    - Tile Cordinates
+        - Cordinate X (Left To Right) (Min 0, Max 9,999)
+            - Cordinate Y (Up To Down) (Min 0, Max 9,999)
+    - Tile Data Storage Parameters
+        - Cordinate X
+        - Cordinate Y
+        - Ownership (Nation X, Nation Y, None)
+        - Type of Tile (Tile ID)
+        - Population
+        - Military Units (Boolean (If there are any Units), Ownership, Total Military Power, Full List of all Units, Boolean (If there is a Battle), Which Tile are the Units Attacking or Getting Attacked by, State of Battle (Winning, Losing), Duration Left of Battle)
+    - Nation Data Storage Parameters
+        - Name
+        - Nation ID
+        - List of Owned Tiles
+        - List of Researches Done
+        - Current Research Being Done and its Progress Status
+        - List of Resources And Their Quantities
+        - List of Resource Gains
+        - Boolean Value If At War
+        - List of Nations it is at War with
+        - List of Automation Parameters
+- Automation Parameters
+    -
